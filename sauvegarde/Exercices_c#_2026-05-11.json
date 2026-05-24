@@ -1,0 +1,44 @@
+{
+  "title": "Exercices c#",
+  "questions": [
+    {
+      "id": "r8fqc0",
+      "type": "qcm1",
+      "text": "On vous fournit le programme suivant qui calcule le montant TTC en fonction d’un montant HT :\n\n string stva;\n double montantHT, montantTTC, tva;\n tva = .2;\nVersion 1\nstva = Console.ReadLine();\ntva = Convert.ToDouble(stva);\nmontantTTC = montantHT * (1 + tva);\nConsole.WriteLine(montantTTC);\nVersion 2\nmontantTTC = montantHT * tva;\nConsole.WriteLine(montantTTC);\nVersion 3\nmontantTTC = montantHT * (1 + tva);\nConsole.WriteLine(montantTTC);\nSelon vous, quelle est la meilleure version ?",
+      "expl": "",
+      "image": null,
+      "opts": [
+        {
+          "id": "qudf6y",
+          "t": "Version 1",
+          "c": false
+        },
+        {
+          "id": "spx790",
+          "t": "Version 2",
+          "c": false
+        },
+        {
+          "id": "dxoofw",
+          "t": "Version 3",
+          "c": true
+        }
+      ]
+    }
+  ],
+  "config": {
+    "shuffle": false,
+    "score": true,
+    "expl": true,
+    "corrMode": "immediate",
+    "askname": true,
+    "defaultName": "",
+    "timer": false,
+    "timerH": 0,
+    "timerM": 15,
+    "timerS": 0,
+    "allowretry": true,
+    "sheetsUrl": "",
+    "sendresults": true
+  }
+}

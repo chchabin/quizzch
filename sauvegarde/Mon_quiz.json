@@ -1,0 +1,58 @@
+{
+  "title": "Mon quiz",
+  "questions": [
+    {
+      "id": "1gcaaz",
+      "type": "qcm1",
+      "text": "couleur",
+      "expl": "bleu",
+      "image": null,
+      "opts": [
+        {
+          "id": "byesn3",
+          "t": "bleu",
+          "c": true
+        },
+        {
+          "id": "u7y8bv",
+          "t": "rouge",
+          "c": false
+        }
+      ]
+    },
+    {
+      "id": "rtsatn",
+      "type": "qcm1",
+      "text": "forme",
+      "expl": "carre",
+      "image": null,
+      "opts": [
+        {
+          "id": "aeg07i",
+          "t": "rond",
+          "c": false
+        },
+        {
+          "id": "3cbdw3",
+          "t": "carre",
+          "c": true
+        }
+      ]
+    }
+  ],
+  "config": {
+    "shuffle": false,
+    "score": true,
+    "expl": true,
+    "corrMode": "immediate",
+    "askname": true,
+    "defaultName": "",
+    "timer": false,
+    "timerH": 0,
+    "timerM": 15,
+    "timerS": 0,
+    "allowretry": true,
+    "sheetsUrl": "",
+    "sendresults": false
+  }
+}

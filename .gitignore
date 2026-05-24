@@ -1,0 +1,9 @@
+# Scripts de correction temporaires
+_fix*.ps1
+
+# Fichiers de test
+test_quiz.html
+test-judge0.html
+
+# Fichiers IDE WebStorm
+.idea/
